@@ -12,7 +12,7 @@ interface User extends Author {
     id: string;
     name: string;
     email: string;
-    password?: number[];
+    password: number[];
     posts: Post[],
     sayHello: () => string
 }
